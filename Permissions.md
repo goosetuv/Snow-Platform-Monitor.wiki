@@ -37,4 +37,4 @@ Under the following databases:
 - master
 - model
 
-As well as **EXECUTE** permissions on msdb for `agent_datetime` usage.
+As well as **EXECUTE** permissions on msdb for `agent_datetime` usage.  If you're unsure how to assign execute permissions to an account please view this [answer](https://stackoverflow.com/a/38768906) on stackoverflow. 
