@@ -36,3 +36,5 @@ Under the following databases:
 - msdb
 - master
 - model
+
+As well as **EXECUTE** permissions on msdb for `agent_datetime` usage.
