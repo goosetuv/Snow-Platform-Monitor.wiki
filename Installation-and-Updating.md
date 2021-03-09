@@ -4,7 +4,7 @@ The installation of **Snow Platform Monitor** is reasonably simple, this must be
 
 1. Download the [latest release](https://github.com/goosetuv/Snow-Platform-Monitor/releases/) of Snow Platform Monitor  
 2. Unzip the .msi and run - you can change the installation path, however default is recommended
-3. Once installed, open **SnowPlatformMonitor.exe** as Administrator
+3. Once installed, open **SnowPlatformMonitor.Configurator.exe** as Administrator
 4. Configure each tab, please note each tab is mandatory for configuration
 5. Once each tab is configured, click on **Service** and install and start the service
 
@@ -17,7 +17,7 @@ If the log file is not visible, please confirm that the [permissions](https://gi
 To update **Snow Platform Monitor**, much like installation this must be completed by a user that is an Administrator on the desired installation machine.
 
 1. Download the [latest release](https://github.com/goosetuv/Snow-Platform-Monitor/releases/) of Snow Platform Monitor
-2. Open **SnowPlatformMonitor.exe** as Administrator and stop the service, then close the Configuration GUI
+2. Open **SnowPlatformMonitor.Configurator.exee** as Administrator and stop the service, then close the Configuration GUI
 3. Unzip the .msi and run
-4. Reopen **SnowPlatformMonitor.exe** and confirm on the **help** tab that it is the latest version
+4. Reopen **SnowPlatformMonitor.Configurator.exe** and confirm on the **help** tab that it is the latest version
 5. Restart the service
