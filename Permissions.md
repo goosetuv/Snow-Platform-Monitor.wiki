@@ -12,6 +12,7 @@ The account running the services requires access to the following directories on
 | C:\Program Files\Laim McKenzie\Snow Platform Monitor\Configuration                | Read & execute, List folder contents, Read, Write | SPM Installation Server | SPM Installation Server |
 | C:\Program Files\Laim McKenzie\Snow Platform Monitor\Exports                      | Read & execute, List folder contents, Read, Write | SPM Installation Server | SPM Installation Server |
 | C:\Program Files\Laim McKenzie\Snow Platform Monitor\Logs                       | Read & execute, List folder contents, Read, Write | SPM Installation Server | SPM Installation Server |
+| C:\Program Files\Laim McKenzie\Snow Platform Monitor\Resources                       | Read & execute, List folder contents, Read, Write | SPM Installation Server | SPM Installation Server |
 
 For example, if you have SPM installed on SERVER001 but your inventory is SERVER002, the account running the service must be able to read the directory using \\hostname\drive$\ from the SPM server.
 
