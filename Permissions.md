@@ -1,10 +1,10 @@
 There is a few different accounts that are used for SPM which require specific permissions.
 
-**Note:** You can provide the Service Account with Administrator rights on all of the relevant servers and it will work out of the box.  The below is merely for those who have high-security controls and require specific permissions.  Using non-administrator accounts is not tested, and may return questionable results. 
+**Note:** You can provide the Running Account with Administrator rights on all of the relevant servers and it will work out of the box.  The below is merely for those who have high-security controls and require specific permissions.  Using non-administrator accounts is not tested, and may return questionable results. 
 
-## Windows (Service)
+## Windows (Service [v1.x] and Aggregator [v2.x])
 ### Directory Permissions (Required)
-The account running the services requires access to the following directories on the installed device
+The account running the service [v1.x] or aggregator [v2.x] requires access to the following directories on the installed device
 
 | Path                                                                              | Permissions                                       | Location                | Destination             |
 |-----------------------------------------------------------------------------------|---------------------------------------------------|-------------------------|-------------------------|
@@ -14,7 +14,7 @@ The account running the services requires access to the following directories on
 | C:\Program Files\Laim McKenzie\Snow Platform Monitor\Logs                       | Read & execute, List folder contents, Read, Write | SPM Installation Server | SPM Installation Server |
 | C:\Program Files\Laim McKenzie\Snow Platform Monitor\Resources                       | Read & execute, List folder contents, Read, Write | SPM Installation Server | SPM Installation Server |
 
-For example, if you have SPM installed on SERVER001 but your inventory is SERVER002, the account running the service must be able to read the directory using \\hostname\drive$\ from the SPM server.
+For example, if you have SPM installed on SERVER001 but your inventory is SERVER002, the account running the service [v1.x] or aggregator [v2.x] must be able to read the directory using \\hostname\drive$\ from the SPM server.
 
 ### Additional Permissions (Optional)
 If you wish to collection the Server Services or Service Storage, you will need permissions for the following
