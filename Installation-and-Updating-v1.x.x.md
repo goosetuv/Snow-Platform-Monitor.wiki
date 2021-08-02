@@ -1,3 +1,6 @@
+## Notice
+This article is only applies to versions [1.x, 1.2, 1.3 and 1.4.x](https://github.com/goosetuv/Snow-Platform-Monitor/tags). For version documentation for version 2.x, please refer to [Installation and Updating v2.x](/goosetuv/snow-platform-monitor/wiki/Installation-and-Updating-v2.x).
+
 ## Installation
 
 The installation of **Snow Platform Monitor** is reasonably simple, this must be completed by a user that is Administrator on the desired installation machine. 
