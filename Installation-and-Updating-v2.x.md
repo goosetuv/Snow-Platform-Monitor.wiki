@@ -15,6 +15,6 @@ It is recommended to install v2.0 as a fresh install to ensure that all left ove
 - While on the **Service** tab, click Uninstall and uninstall the SPM Service from your machine
 - Close the **SnowPlatformMonitor.Configurator.exe**
 - Install v2.0 over the top of v1.X as you usually would with revisions of v1.X
-- Go to **C:\Program Files\Laim McKenzie\Snow Platform Monitor\** and delete
+- Go to C:\Program Files\Laim McKenzie\Snow Platform Monitor\ and delete
   - SnowPlatformMonitor.Service.exe
   - SnowPlatformMonitor.Service.exe.config
